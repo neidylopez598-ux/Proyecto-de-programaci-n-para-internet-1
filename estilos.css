@@ -1,0 +1,55 @@
+:root {
+    --color-primario: #e64a33;
+    --color-primario-hover: #c83b26;
+    --color-oscuro: #1d2530;
+    --color-texto: #2f3542;
+    --color-fondo: #f7f8fa;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    margin: 0;
+}
+
+.topbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e9ecef;
+    font-size: 0.85rem;
+}
+
+.marca-logo {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--color-primario);
+    text-decoration: none;
+}
+
+.marca-logo:hover {
+    color: var(--color-primario-hover);
+}
+
+.btn-acento {
+    background-color: var(--color-primario);
+    color: #ffffff;
+    border: none;
+}
+
+.btn-acento:hover {
+    background-color: var(--color-primario-hover);
+    color: #ffffff;
+}
+
+.hero-banner {
+    background: linear-gradient(rgba(29, 37, 48, 0.74), rgba(29, 37, 48, 0.74)),
+                url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+    min-height: 320px;
+    display: flex;
+    align-items: center;
+    color: #ffffff;
+}
+
+.card {
+    border-radius: 10px;
+}
